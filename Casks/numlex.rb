@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
 cask "numlex" do
-  version "6.0.0"
-  sha256 "d0ae8fd714266fcfbdb34fddd4a988a006fe73b667228b52bb4745091bccf831"
+  version "6.0.1"
+  sha256 "e6bbfd9f32441f471bcebb577b46a8f2e7ca9235fce52b522555183d1d4b0069"
 
-  url "https://github.com/Qulierm/Numlex/releases/download/6.0.0/Numlex-6.0.0-macOS-arm64.dmg"
+  url "https://github.com/Qulierm/Numlex/releases/download/6.0.1/Numlex-6.0.1-macOS-arm64.dmg"
   name "Numlex"
   desc "Notepad calculator with live math, units, currencies and dates"
   homepage "https://github.com/Qulierm/Numlex"
